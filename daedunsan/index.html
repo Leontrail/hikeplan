@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>완주 대둔산 산행 (12/5)</title>
+<meta name="description" content="12월 5일(토) 대둔산 원점회귀 산행 일정·코스·날씨·준비물">
+<meta property="og:title" content="완주 대둔산 산행 (12/5 토)">
+<meta property="og:description" content="마천대·낙조대 6.5km 원점회귀 · 아이젠 권장">
+<meta property="og:image" content="images/winter-ridge.jpg">
+<style>
+  :root{
+    --ink:#1f2a24; --muted:#5d6b63; --line:#dfe5e0; --bg:#f6f7f4; --card:#fff;
+    --accent:#2f6b4f; --accent-soft:#e6f0ea; --warn:#a4471d; --warn-soft:#fbeee6;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.65;font-size:16px}
+  a{color:var(--accent)}
+  .hero{position:relative;min-height:46vh;display:flex;align-items:flex-end;color:#fff;
+    background:#2b3a32 url("images/winter-ridge.jpg") center/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.65))}
+  .hero-inner{position:relative;z-index:1;width:100%;max-width:860px;margin:0 auto;padding:28px 20px}
+  .hero .date{display:inline-block;background:rgba(255,255,255,.18);backdrop-filter:blur(4px);
+    border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-size:14px;letter-spacing:.02em}
+  .hero h1{margin:10px 0 6px;font-size:clamp(28px,6vw,44px);line-height:1.2;letter-spacing:-.01em}
+  .hero p{margin:0;opacity:.92}
+  nav{position:sticky;top:0;z-index:5;background:rgba(246,247,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  nav ul{list-style:none;margin:0 auto;padding:0 12px;max-width:860px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav a{display:block;padding:12px 10px;white-space:nowrap;text-decoration:none;color:var(--muted);font-size:15px}
+  nav a:hover{color:var(--ink)}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 48px}
+  section{padding-top:28px}
+  h2{font-size:22px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+  h3{font-size:17px;margin:22px 0 8px}
+  .lead{margin:0 0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 16px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .stat b{display:block;font-size:22px;line-height:1.2}
+  .stat span{font-size:13px;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  th{color:var(--muted);font-weight:600;width:84px}
+  .kv th{white-space:nowrap}
+  .tl{list-style:none;margin:0;padding:0}
+  .tl li{display:flex;gap:12px;padding:3px 0}
+  .tl .t{min-width:76px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .pending{color:var(--muted)}
+  .note{background:var(--accent-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .warn{background:var(--warn-soft);color:#5a2a12;border-radius:10px;padding:12px 14px;margin:12px 0}
+  .warn strong{color:var(--warn)}
+  ol.route{padding-left:22px;margin:8px 0}
+  ol.route li{padding:2px 0}
+  figure{margin:16px 0}
+  figure img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#ddd}
+  figcaption{font-size:13.5px;color:var(--muted);margin-top:6px}
+  figure.portrait{max-width:340px}
+  ul.check{list-style:none;padding:0;margin:6px 0}
+  ul.check li{padding:4px 0 4px 28px;position:relative}
+  ul.check li::before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border:2px solid var(--accent);border-radius:4px}
+  ul.check li.must{font-weight:600}
+  ul.check li.must::before{background:var(--accent)}
+  ul.dots{padding-left:20px;margin:6px 0}
+  ul.dots li{padding:3px 0}
+  .credits{font-size:13px;color:var(--muted)}
+  .credits li{padding:2px 0}
+  footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="date">2026년 12월 5일 (토)</span>
+    <h1>완주 대둔산 산행</h1>
+    <p>마천대·낙조대를 도는 6.5km 원점회귀 · 아이젠 권장</p>
+  </div>
+</header>
+
+<nav aria-label="목차">
+  <ul>
+    <li><a href="#overview">일정</a></li>
+    <li><a href="#course">코스</a></li>
+    <li><a href="#weather">날씨</a></li>
+    <li><a href="#gear">준비물</a></li>
+    <li><a href="#safety">안전</a></li>
+    <li><a href="#photos">풍경</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section id="overview">
+  <h2>일정 개요</h2>
+  <p class="lead">12/5(토) 베트남 친구들과 함께 마천대(878m)·낙조대를 도는 6.5km 원점회귀 산행이에요. 당일 컨디션이 나쁘면 낙조대 왕복은 생략하고 신선암으로 하산할 수 있어요.</p>
+  <div class="card">
+    <table class="kv">
+      <tr><th>날짜</th><td>12/5 (토)</td></tr>
+      <tr><th>시간</th><td>
+        <ul class="tl">
+          <li><span class="t">06:30</span><span>집합 · 회사 정문 (회사에서 아침 먹기 추천)</span></li>
+          <li><span class="t">08:30</span><span>도착·준비 후 09:00 산행 시작</span></li>
+          <li><span class="t">14:00</span><span>하산 예상</span></li>
+          <li><span class="t">16:00</span><span>회사 복귀 후 이른 석식</span></li>
+        </ul>
+      </td></tr>
+      <tr><th>참석</th><td>현재 10명 — Seed 5인, 경국, 문영, 유나, 진덕, 레옹<br><span class="pending">확인 중: 진영, 선영, 민석, 강희, 보스, 의진</span></td></tr>
+      <tr><th>차량 지원</th><td>경국, 진덕, 레옹</td></tr>
+      <tr><th>들머리</th><td>대둔산도립공원 주차장, 무료<br><span class="pending">완주군 운주면 대둔산공원길 23</span></td></tr>
+      <tr><th>소요시간</th><td>약 5시간</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="course">
+  <h2>코스·경로</h2>
+  <p class="lead">금강구름다리·삼선계단으로 마천대에 오른 뒤 낙조대를 다녀오고 용문골로 내려오는 원점회귀 코스예요.</p>
+
+  <div class="stats">
+    <div class="stat"><b>6.5km</b><span>거리</span></div>
+    <div class="stat"><b>4시간 7분</b><span>이동 시간</span></div>
+    <div class="stat"><b>678m</b><span>총 획득고도</span></div>
+    <div class="stat"><b>878.9m</b><span>마천대 정상</span></div>
+  </div>
+
+  <figure>
+    <img src="images/route.jpg" alt="램블러 지도 위의 이동 경로와 고도·속도 그래프" loading="lazy" width="1400" height="1435">
+    <figcaption>오른쪽 아래 초록 핀이 주차장(출발·도착)이에요. 왼쪽 길로 올라 마천대→칠성봉→낙조대를 들른 뒤 오른쪽 용문골로 내려옵니다. 그래프는 고도(녹색)와 속도(적색). 출처: <a href="https://www.ramblr.com/web/mymap/trip/100003417/11164501">램블러 edwinking8116님 트립</a> 화면 캡처</figcaption>
+  </figure>
+
+  <ol class="route">
+    <li>대둔산도립공원 주차장 출발 → 입장매표소</li>
+    <li>동심바위</li>
+    <li>금강구름다리 → 삼선계단 (높이감 큼, 천천히)</li>
+    <li>마천대 정상 (878.9m)</li>
+    <li>용문삼거리 → 낙조대 왕복 (간식, 컨디션에 따라 생략 판단)</li>
+    <li>용문삼거리 → 신선암 → 용문골</li>
+    <li>주차장 도착 (하산, 바위·계단 주의)</li>
+  </ol>
+
+  <div class="card">
+    <table class="kv">
+      <tr><th>평균 속도</th><td>1.6km/h</td></tr>
+      <tr><th>최고점</th><td>901m (GPS 기준, 마천대 정상석은 878.9m)</td></tr>
+      <tr><th>기준 기록</th><td><a href="https://www.ramblr.com/web/mymap/trip/100003417/11164501">edwinking8116님 10/4 트립</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="weather">
+  <h2>날씨</h2>
+  <p class="lead">기상청 중기예보(11/27 18시 발표) 기준 12/5 전주 7~13°C, 무주 4~11°C예요. 대둔산은 두 지점 사이 산간이라 무주 쪽 값에 가까울 것으로 보고, 12/3~4일 단기예보로 다시 확인할게요.</p>
+  <div class="card">
+    <table>
+      <tr><th style="width:auto">지점 (12/5)</th><th style="width:auto">최저</th><th style="width:auto">최고</th><th style="width:auto">출처</th></tr>
+      <tr><td>전주</td><td>7°C</td><td>13°C</td><td>기상청 중기예보</td></tr>
+      <tr><td>무주</td><td>4°C</td><td>11°C</td><td>기상청 중기예보</td></tr>
+    </table>
+  </div>
+  <p class="note">기온은 산 아래 기준이에요. 마천대 능선은 5°C 안팎 더 낮고 바람이 강해 체감은 영하일 수 있어요. 최신 예보: <a href="https://www.weather.go.kr/w/forecast/overall/mid-term.do?stnId1=146">기상청 중기예보(전북)</a></p>
+</section>
+
+<section id="gear">
+  <h2>준비물</h2>
+  <div class="warn"><strong>아이젠은 챙겨 가기 권장</strong> — 쿠팡 2만원대 이상 제품 추천. 눈 소식은 없지만, 그늘진 계단과 바위 하산길이 얼어 있을 수 있어요.</div>
+
+  <h3>복장 — 두껍게 말고 얇게 여러 겹</h3>
+  <p>겨울이라 방한에 신경 쓰되, 두꺼운 패딩을 입고 오르면 땀에 젖고 쉬는 동안 오히려 추워져요. 올라갈 때는 살짝 쌀쌀하다 싶을 정도로 입고, 쉬거나 정상에서 경량패딩을 꺼내 입어요.</p>
+  <ul class="check">
+    <li>등산화 또는 편한 신발</li>
+    <li>속건성 상의 + 얇은 보온 중간층 (플리스 등)</li>
+    <li>방풍 재킷</li>
+    <li class="must">경량패딩 (가방에 넣어 가기, 휴식·정상에서 착용)</li>
+    <li>장갑, 목도리나 넥워머, 모자</li>
+    <li>여벌 양말</li>
+  </ul>
+
+  <h3>음식·물</h3>
+  <ul class="check">
+    <li>물 1L (따뜻한 물이나 차를 보온병에 담으면 좋음)</li>
+    <li>간식 (아침 식사 후 빵·과일 테이크아웃)</li>
+  </ul>
+
+  <h3>장비·안전</h3>
+  <ul class="check">
+    <li class="must">아이젠 (권장, 챙겨 가기)</li>
+    <li>배낭 (20L 안팎)</li>
+    <li>등산 스틱</li>
+    <li>쓰레기 봉지</li>
+    <li>갈아입을 옷과 신발</li>
+  </ul>
+</section>
+
+<section id="safety">
+  <h2>안전·참고</h2>
+  <p class="lead">9시에 시작해 오후 2~3시 하산이 목표예요. 12월 초 일몰은 오후 5시 15분경(대략)이라 여유는 있지만, 낙조대 왕복은 시간을 보고 결정해요.</p>
+  <ul class="dots">
+    <li>공원 이용시간 07:00~18:30, 입장료·주차 무료 (대둔산도립공원관리사무소 063-290-2742), 기상에 따라 통제 가능</li>
+    <li>금강구름다리·삼선계단은 높이감이 커서 고소공포증이 있으면 무리하지 않기. 손잡이를 잡고 앞사람과 간격을 두고 천천히</li>
+    <li>결빙 구간(계단·바위·그늘진 하산길)에서는 미리 아이젠 착용</li>
+    <li>마천대 이후에도 낙조대 왕복과 하산이 남아 있으니 체력 배분</li>
+    <li>주말에는 일찍 도착</li>
+    <li>천천히 풍경을 즐기는 산행</li>
+    <li>하산 후 회사 복귀해 늦은 점심 겸 이른 저녁 (술은 원하는 사람만 적당히)</li>
+  </ul>
+</section>
+
+<section id="photos">
+  <h2>대둔산 초겨울 풍경</h2>
+  <p class="lead">눈 없는 겨울의 대둔산이에요. 잎이 다 지고 바위 능선이 드러나 12월 초에 보게 될 모습과 비슷해요.</p>
+
+  <figure>
+    <img src="images/winter-ridge.jpg" alt="2월 대둔산 능선, 잎 진 나무와 암봉" loading="lazy" width="1024" height="683">
+    <figcaption>2월 초의 대둔산 능선</figcaption>
+  </figure>
+  <figure>
+    <img src="images/geumgang-bridge.jpg" alt="금강구름다리, 잎 진 나무 사이 암봉" loading="lazy" width="1040" height="780">
+    <figcaption>금강구름다리</figcaption>
+  </figure>
+
+  <h3>삼선계단</h3>
+  <p>경사가 급한 철제 계단이에요. 손잡이를 잡고 한 명씩 천천히.</p>
+  <figure>
+    <img src="images/samseon.jpg" alt="암벽을 타고 오르는 삼선계단 전경" loading="lazy" width="1024" height="683">
+  </figure>
+
+  <h3>마천대</h3>
+  <p>대둔산 정상(878.9m)의 개척탑. 인증 사진 찍는 곳이에요.</p>
+  <figure class="portrait">
+    <img src="images/macheondae.jpg" alt="마천대 정상 개척탑" loading="lazy" width="512" height="992">
+  </figure>
+
+  <h3>낙조대</h3>
+  <p>낙조대 쪽에서 남쪽 마천대 방향을 바라본 능선이에요. 일출·일몰 명소로 꼽히는 전망지예요. (10월 초 촬영)</p>
+  <figure>
+    <img src="images/nakjodae-view.jpg" alt="낙조대 쪽에서 바라본 대둔산 능선" loading="lazy" width="1040" height="780">
+  </figure>
+</section>
+
+<section id="sources">
+  <h2>출처</h2>
+  <ul class="credits">
+    <li>사진: 능선 — <a href="https://www.flickr.com/photos/ejorpin/5440529154/">Emily Orpin, Flickr, 2011년 2월</a> (<a href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>)</li>
+    <li>사진: 삼선계단 — <a href="https://www.flickr.com/photos/ejorpin/5705903027/">Emily Orpin, Flickr, 2011년 4월</a> (<a href="https://creativecommons.org/licenses/by-nc/2.0/">CC BY-NC 2.0</a>)</li>
+    <li>사진: <a href="https://commons.wikimedia.org/wiki/File:Geumgang_bridge_1.jpg">금강구름다리</a>, <a href="https://commons.wikimedia.org/wiki/File:Macheondae.jpg">마천대</a> — Wikimedia Commons, 2016년 3월 (퍼블릭 도메인)</li>
+    <li>사진: 낙조대 쪽 능선 — <a href="https://commons.wikimedia.org/wiki/File:Nakjo_cabin_looking_at_Macheondae.jpg">RYU Cheol, Wikimedia Commons, 2010년 10월</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>)</li>
+    <li>경로·기록: <a href="https://www.ramblr.com/web/mymap/trip/100003417/11164501">램블러 "대둔산 산행" (edwinking8116, 2026-10-04)</a></li>
+    <li><a href="https://www.ktriptips.com/kor/tourspot/127673">한국관광공사 대둔산도립공원(전북) 안내</a> · <a href="https://www.ktriptips.com/kor/tourspot/2707908">대둔산케이블카 안내</a></li>
+    <li><a href="https://www.weather.go.kr/w/forecast/overall/mid-term.do?stnId1=146">기상청 중기예보 (전북)</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>2026년 11월 28일 기준으로 정리 · 날씨는 산행 2~3일 전에 다시 업데이트할 예정이에요.</footer>
+
+</body>
+</html>
