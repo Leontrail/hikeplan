@@ -42,5 +42,65 @@
  "무등산": {
   "local": "photos/mudeungsan.jpg",
   "credit": ""
+ },
+ "지리산(노고단)": {
+  "local": "photos/jirisan_nogodan.jpg",
+  "credit": ""
+ },
+ "계룡산": {
+  "local": "photos/gyeryongsan.jpg",
+  "credit": ""
+ },
+ "민주지산": {
+  "local": "photos/minjujisan.jpg",
+  "credit": ""
+ },
+ "치악산": {
+  "local": "photos/chiaksan.jpg",
+  "credit": ""
+ },
+ "방태산": {
+  "local": "photos/bangtaesan.jpg",
+  "credit": ""
+ },
+ "내장산": {
+  "local": "photos/naejangsan.jpg",
+  "credit": ""
+ },
+ "대둔산": {
+  "local": "photos/daedunsan.jpg",
+  "credit": ""
+ },
+ "가지산": {
+  "local": "photos/gajisan.jpg",
+  "credit": ""
+ },
+ "yeongnam:2": {
+  "local": "photos/gajisan.jpg",
+  "credit": ""
+ },
+ "광덕산(천안)": {
+  "local": "photos/gwangdeoksan.jpg",
+  "credit": ""
+ },
+ "속리산": {
+  "local": "photos/songnisan.jpg",
+  "credit": ""
+ },
+ "북한산": {
+  "local": "photos/bukhansan.jpg",
+  "credit": ""
+ },
+ "점봉산(곰배령)": {
+  "local": "photos/gombaeryeong.jpg",
+  "credit": ""
+ },
+ "선자령": {
+  "local": "photos/seonjaryeong.jpg",
+  "credit": ""
+ },
+ "오대산": {
+  "local": "photos/odaesan.jpg",
+  "credit": ""
  }
 }
